@@ -116,6 +116,8 @@ These are development results, not a promise of identical performance on every c
 
 ## Development
 
+**Status: done; bugs or improvements only (owner). Next card if a bug is reported: GR-001** (no card is open; the first reported bug or improvement becomes GR-001).
+
 GroupRail is plain Manifest V3 JavaScript, HTML, and CSS. It has no build step and no third-party runtime dependencies.
 
 Run the tests with a recent Node.js version:
